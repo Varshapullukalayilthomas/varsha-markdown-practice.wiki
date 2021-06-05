@@ -7,3 +7,12 @@ Here is the list of things
 1. Create a link to email address
 1. Create a table of content
 1. Create a link to Youtube video 
+### Create a table
+|sl.no|student name|session attended|
+---|---|---
+|1|varsha|yes
+|2|arya|yes
+|3|athira|yes
+|4|devisree|yes
+|5|bhavan|yes
+
