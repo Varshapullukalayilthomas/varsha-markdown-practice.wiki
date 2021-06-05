@@ -1,5 +1,8 @@
-
-practice markdown commands
+# Table of Content
+[Practice Markdown Commands](#Practice-Markdown-Commands)
+[To Do List](##To-Do-List)
+[Create a table](###Create-a-table)
+# Practice Markdown Commands
 ## To Do List
 Here is the list of things
 1. Table
@@ -19,6 +22,7 @@ a random image
 ![mark down practice](https://github.com/Varshapullukalayilthomas/varsha-markdown-practice/blob/main/IMG_20210531_113558.jpg)
 ### Create a link to webpage or email address
 [click here to send an email to us](varsha02021991@gmail.com)
+### Create a table of content
 
 
 
